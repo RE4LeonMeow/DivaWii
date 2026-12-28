@@ -1,6 +1,6 @@
 # DivaWii
 
-*Hatsune Miku: Project DIVA* (PSP, 2009), recompiled to run on the Nintendo Wii, by 4wu4.
+*Hatsune Miku: Project DIVA* (PSP, 2009), recompiled to run on the Nintendo Wii, by me.
 It runs from the Homebrew Channel, at about 30 fps in songs, in Japanese or English.
 
 This is an unofficial fan project, not made or endorsed by SEGA or Crypton Future Media.
