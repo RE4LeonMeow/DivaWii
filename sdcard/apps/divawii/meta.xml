@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>DivaWii</name>
+  <coder>4wu4</coder>
+  <version>1.0</version>
+  <short_description>Hatsune Miku: Project DIVA on Wii</short_description>
+  <long_description>Hatsune Miku: Project DIVA, recompiled from PSP to Wii.
+
+Plays in Japanese or English, with a Wii Remote, Nunchuk, Classic Controller or GameCube controller. Press + on the start screen for the options.
+
+The game does not save by itself: choose Save in the home menu.
+
+Controls are in the readme of the repo:
+https://github.com/RE4LeonMeow/DivaWii
+
+Report any issues on my Discord server:
+https://discord.gg/5PVsXAgvM2
+
+This is an unofficial fan project, based on Project Diva Recomp by Rhalekey.</long_description>
+  <ahb_access/>
+</app>

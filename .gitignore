@@ -1,0 +1,27 @@
+# The game, and everything made from it: never commit.
+/Game/
+/DivaWii-SD/
+/build/
+*.iso
+*.cso
+*.dol
+*.elf
+*.ELF
+*.bin
+*.BIN
+*.prx
+*.PRX
+*.afs
+*.AFS
+*.pmf
+*.PMF
+*.at3
+*.AT3
+*.png
+!/sdcard/apps/divawii/icon.png
+
+# In the release zip.
+/allegrexrecomp.exe
+
+__pycache__/
+*.pyc
