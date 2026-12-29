@@ -70,6 +70,12 @@ release zip, or build it yourself with CMake from `third_party/psprecomp`. How t
 
 The movies and Ad Hoc mode.
 
+## About AI usage
+
+AI was used for assistance in this project as i had issues with stutters, saving, and few others.
+
+Thanks for understanding hope u enjoy it neverless.
+
 ## License
 
 MIT, as Project Diva Recomp and psprecomp, whose code is in here: see [LICENSE](LICENSE). The game, its music and its characters belong to their owners.
